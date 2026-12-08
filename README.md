@@ -75,11 +75,23 @@ Let Ri = Rf = 10 KΩ
 **LPF:**
   **CIRCUIT DIAGRAM**
 
+  <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/79d46627-a200-4587-8130-bf9e8d18d00a" />
+
+
 
   **MODEL GRAPH:**
 
+  <img width="363" height="350" alt="image" src="https://github.com/user-attachments/assets/3dc7ff51-37e5-4860-9313-e5e81787d420" />
+
+  <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/839476e0-bcbe-4d97-911f-28e3a8044a2b" />
+
+
+
 
   **TABULATION:**
+
+  <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/8e8fd3af-d76b-4c8b-9b12-98625a8298ec" />
+
  
 
 
@@ -88,7 +100,11 @@ Let Ri = Rf = 10 KΩ
   **CIRCUIT DIAGRAM**
 
 
+
   **MODEL GRAPH:**
+
+  <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/15c02229-d061-4f2b-bfd3-aab401a265c8" />
+
 
 
   **TABULATION:**
@@ -98,6 +114,9 @@ Let Ri = Rf = 10 KΩ
 
 
   **MODEL GRAPH:**
+
+  <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/5d9377b7-5ea1-4560-8e03-4f96434ac868" />
+
 
 
   **TABULATION:**
@@ -113,6 +132,14 @@ Let Ri = Rf = 10 KΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
+
+  <img width="1151" height="1599" alt="image" src="https://github.com/user-attachments/assets/d90e5e8f-8f7e-4313-bde9-a507f749fb32" />
+
+  <img width="1023" height="1600" alt="image" src="https://github.com/user-attachments/assets/cb2ec7fe-a1b9-4278-b572-59dbaf722a4a" />
+
+<img width="1117" height="1600" alt="image" src="https://github.com/user-attachments/assets/19620dc1-e984-477c-9492-d7f150601359" />
+
+
   
 
 **RESULT:**
